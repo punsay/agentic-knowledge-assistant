@@ -1,4 +1,20 @@
 
+# Document chunker
+#
+# Concept: Long documents are split into smaller overlapping
+# chunks. Retrieval then returns a focused passage instead
+# of an entire policy file. Overlap helps keep sentences
+# that sit on a chunk boundary from being lost.
+#
+# What this file does:
+# - Splits text into fixed-size character windows
+# - Uses a configurable overlap between neighboring chunks
+# - Copies document metadata onto each chunk and assigns
+#   a chunk_id such as leave_policy.md:0
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.rag.chunker
+
 from agentic_knowledge_assistant.rag.document_loader import (
     load_documents,
 )

@@ -1,4 +1,22 @@
 
+# Interactive chatbot
+#
+# Concept: A chatbot keeps conversation history and resends
+# it on each turn so the model can remember earlier messages.
+# This is still a plain LLM chat: it does not search company
+# documents.
+#
+# What this file does:
+# - Runs a terminal chat loop against the Responses API
+# - Stores user and assistant messages in memory
+# - Supports /help, /reset, /stats, and /exit
+# - Tracks tokens and estimated cost for the session
+# - Handles API errors without losing conversation history
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.chatbot
+#     or: uv run agentic-knowledge-assistant
+
 import os
 import openai
 from dotenv import load_dotenv

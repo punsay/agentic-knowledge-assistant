@@ -1,4 +1,22 @@
 
+# In-memory vector store
+#
+# Concept: After chunks are embedded, RAG needs a place to
+# keep each chunk, its metadata, and its vector. Search
+# compares a query vector with every stored vector and
+# returns the closest matches.
+#
+# What this file does:
+# - Stores chunk text, metadata, and embeddings in memory
+# - Searches by cosine similarity with top_k and min_score
+# - Saves and loads the store as JSON on disk
+#
+# This is a teaching implementation, not a production
+# vector database.
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.rag.vector_store
+
 import json
 from pathlib import Path
 

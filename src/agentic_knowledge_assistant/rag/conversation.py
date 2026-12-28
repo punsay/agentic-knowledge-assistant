@@ -1,4 +1,18 @@
 
+# Conversational RAG
+#
+# Concept: A useful knowledge assistant needs both retrieval
+# and memory. This file combines query rewriting, the RAG
+# pipeline, and conversation history.
+#
+# What this file does:
+# - Rewrites the latest question using recent history
+# - Runs the RAG pipeline on the standalone search question
+# - Stores the original user question and the assistant answer
+# - Supports reset and session token/cost statistics
+#
+# Used by rag/chat.py. This file has no CLI of its own.
+
 from agentic_knowledge_assistant.rag.pipeline import (
     RAGPipeline,
 )

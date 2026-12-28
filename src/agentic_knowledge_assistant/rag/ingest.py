@@ -1,4 +1,22 @@
 
+# Document ingestion
+#
+# Concept: Ingestion is the offline RAG step. Documents are
+# prepared once, then reused at query time. Querying should
+# not re-embed the whole knowledge base on every question.
+#
+# What this file does:
+# 1. Load documents from knowledge/
+# 2. Split them into overlapping chunks
+# 3. Embed every chunk
+# 4. Store chunks and vectors
+# 5. Save the store to data/vector_store.json
+#
+# Run this before retriever, pipeline, or chat demos.
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.rag.ingest
+
 from pathlib import Path
 
 from agentic_knowledge_assistant.rag.document_loader import (

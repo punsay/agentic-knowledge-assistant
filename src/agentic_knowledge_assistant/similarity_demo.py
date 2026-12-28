@@ -1,4 +1,23 @@
 
+# Cosine similarity demo
+#
+# Concept: Cosine similarity measures how closely two vectors
+# point in the same direction. A score near 1.0 means very
+# similar, near 0.0 means unrelated, and near -1.0 means
+# opposite.
+#
+# What this file does:
+# - Implements cosine similarity with NumPy
+# - Compares a few 2D example vectors
+# - Shows that scaled copies score 1.0, perpendicular
+#   vectors score 0.0, and opposite vectors score -1.0
+#
+# This function is reused later by semantic search and the
+# vector store.
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.similarity_demo
+
 import numpy as np
 
 

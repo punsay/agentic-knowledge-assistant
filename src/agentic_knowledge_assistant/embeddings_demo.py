@@ -1,4 +1,18 @@
 
+# Embeddings demo
+#
+# Concept: An embedding model turns text into a list of
+# numbers (a vector). Similar meanings produce vectors that
+# sit close together, which later enables semantic search.
+#
+# What this file does:
+# - Calls the OpenAI embeddings API for a short sample string
+# - Prints the model, vector type, dimensions, and a preview
+# - Prints token usage and estimated embedding cost
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.embeddings_demo
+
 import os
 
 from dotenv import load_dotenv

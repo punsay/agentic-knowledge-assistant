@@ -1,4 +1,22 @@
 
+# Conversational RAG chat
+#
+# Concept: This is the end-to-end learning demo. It answers
+# questions from the ingested knowledge base, remembers the
+# conversation, and rewrites follow-up questions before search.
+#
+# What this file does:
+# - Starts an interactive terminal assistant
+# - Calls ConversationalRAG for each user question
+# - Supports /help, /reset, /stats, /debug, and /exit
+# - In debug mode, shows the rewritten search question and
+#   retrieved chunk IDs with similarity scores
+#
+# Requires ingest.py to have been run first.
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.rag.chat
+
 from openai import OpenAIError
 
 from agentic_knowledge_assistant.rag.conversation import (

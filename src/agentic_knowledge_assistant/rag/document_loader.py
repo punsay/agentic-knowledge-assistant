@@ -1,4 +1,19 @@
 
+# Document loader
+#
+# Concept: RAG starts by reading source documents from disk.
+# Each file becomes a record with the full text and metadata
+# such as the source filename.
+#
+# What this file does:
+# - Walks the knowledge/ folder
+# - Loads .txt and .md files as UTF-8 text
+# - Skips empty files and unsupported extensions
+# - Returns a list of {text, metadata} documents
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.rag.document_loader
+
 from pathlib import Path
 
 

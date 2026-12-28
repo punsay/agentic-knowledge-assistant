@@ -1,4 +1,21 @@
 
+# Query rewriter
+#
+# Concept: Follow-up questions often depend on earlier turns,
+# for example "How many of those can I carry forward?".
+# Retrieval works better if that question is rewritten into
+# a standalone search question before embedding.
+#
+# What this file does:
+# - Sends recent conversation history plus the latest
+#   question to the LLM
+# - Asks the model to rewrite the question without answering it
+# - Leaves the question unchanged when there is no history
+# - Tracks rewrite token usage
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.rag.query_rewriter
+
 import json
 import os
 

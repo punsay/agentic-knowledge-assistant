@@ -1,4 +1,21 @@
 
+# API error-handling demo
+#
+# Concept: Production LLM calls can fail. Catch specific
+# API errors and inspect response status instead of assuming
+# every request succeeds.
+#
+# What this file does:
+# - Sends one short request to the Responses API
+# - Prints the answer when the response completed
+# - Reports incomplete or unexpected response status
+# - Maps common OpenAI errors to readable messages
+#   (auth, permission, missing model, rate limit, timeout,
+#   connection, and generic API errors)
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.error_handling_demo
+
 import os
 import openai
 

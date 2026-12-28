@@ -1,4 +1,21 @@
 
+# Document retriever
+#
+# Concept: Retrieval is the "R" in RAG. The user question
+# is embedded, compared with stored chunk vectors, and the
+# most similar chunks are returned as evidence.
+#
+# What this file does:
+# - Loads the saved vector store from data/vector_store.json
+# - Embeds the question
+# - Returns the top matching chunks above a minimum score
+# - Prints source, chunk ID, score, and chunk text
+#
+# Requires ingest.py to have been run first.
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.rag.retriever
+
 from agentic_knowledge_assistant.rag.embeddings import (
     EmbeddingService,
 )

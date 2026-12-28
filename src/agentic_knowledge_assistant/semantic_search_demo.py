@@ -1,4 +1,23 @@
 
+# Semantic search demo
+#
+# Concept: Semantic search finds documents by meaning, not
+# by exact keyword match. Embed the query and each document,
+# then rank documents by cosine similarity.
+#
+# What this file does:
+# - Embeds a small in-memory set of policy sentences
+# - Asks the user for a question and embeds that query
+# - Ranks all documents by similarity
+# - Prints the top 2 matches plus embedding token cost
+#
+# This is a simplified search over whole sentences. The RAG
+# package later does the same idea over chunked documents
+# stored on disk.
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.semantic_search_demo
+
 import os
 
 from dotenv import load_dotenv

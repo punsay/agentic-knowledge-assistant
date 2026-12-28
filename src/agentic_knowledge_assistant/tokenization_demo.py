@@ -1,3 +1,16 @@
+# Tokenization demo
+#
+# Concept: An LLM does not read text as letters or words.
+# It first splits text into tokens, then works with token IDs.
+#
+# What this file does:
+# - Loads the o200k_base tokenizer used by recent OpenAI models
+# - Encodes a sample string into token IDs
+# - Prints each token ID and the text it represents
+# - Decodes the IDs back to the original string
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.tokenization_demo
 
 import tiktoken
 
@@ -17,4 +30,3 @@ for token in tokens:
 decoded_text = encoding.decode(tokens)
 
 print("Decoded text:", decoded_text)
-

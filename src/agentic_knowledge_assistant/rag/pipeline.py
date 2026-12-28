@@ -1,4 +1,26 @@
 
+# Single-turn RAG pipeline
+#
+# Concept: RAG = retrieve relevant chunks, then generate an
+# answer grounded in those chunks. The model is instructed
+# to use only the supplied context, cite chunk IDs, and
+# refuse when the knowledge base does not contain the answer.
+#
+# What this file does:
+# - Retrieves chunks for a question
+# - Builds a knowledge context block
+# - Sends the context and question to the generation model
+# - Returns the answer, retrieved chunks, and token usage
+# - Skips the generation call when retrieval finds nothing
+#
+# This version answers one standalone question at a time.
+# It does not rewrite follow-up questions or keep chat memory.
+#
+# Requires ingest.py to have been run first.
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.rag.pipeline
+
 import os
 
 from dotenv import load_dotenv

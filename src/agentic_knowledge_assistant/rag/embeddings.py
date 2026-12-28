@@ -1,4 +1,18 @@
 
+# Embedding service
+#
+# Concept: The same embedding model must be used for stored
+# chunks and for user questions, otherwise similarity scores
+# are not comparable.
+#
+# What this file does:
+# - Wraps the OpenAI embeddings API
+# - Embeds many texts in one request, or a single query
+# - Tracks total embedding tokens used
+# - Estimates cost for the configured embedding model
+#
+# Used by ingest.py, retriever.py, and the RAG pipeline.
+
 import os
 
 from dotenv import load_dotenv

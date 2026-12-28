@@ -1,4 +1,22 @@
 
+# LLM API demo
+#
+# Concept: A chat model is called through an API. You send
+# instructions and conversation messages, and the model
+# returns generated text plus metadata such as token usage.
+#
+# What this file currently does:
+# - Loads OPENAI_MODEL and the API key from .env
+# - Sends a short multi-turn conversation to the Responses API
+# - Prints the model reply and the temperature used
+#
+# Commented sections below show earlier experiments:
+# response metadata, token usage, incomplete responses,
+# and estimated API cost.
+#
+# Run:
+#     uv run python -m agentic_knowledge_assistant.llm_demo
+
 import os
 from dotenv import load_dotenv
 from openai import OpenAI

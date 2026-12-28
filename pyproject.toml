@@ -8,6 +8,12 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "langchain>=1.7.1",
+    "langchain-chroma>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.7",
+    "langchain-openai>=1.8.11",
+    "langchain-text-splitters>=1.2.0",
     "numpy>=2.5.5",
     "openai>=3.76.1",
     "python-dotenv>=1.2.5",
